@@ -1,0 +1,1 @@
+{\n  "name": "chris-app",\n  "version": "1.0.0",\n  "description": "Simple Express Hello World WebApp",\n  "main": "app.js",\n  "scripts": {\n    "start": "node app.js",\n    "dev": "node app.js"\n  },\n  "keywords": ["express", "hello-world"],\n  "author": "",\n  "license": "ISC",\n  "dependencies": {\n    "express": "^4.18.2"\n  }\n}
